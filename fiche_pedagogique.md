@@ -73,7 +73,8 @@ Henri Michaux / Untitled (Alphabet) (1944) : Pour l'invention de signes graphiqu
 
 ### Accrochage de rendu
 
-// Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace :
+// Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace : 
+Une table sur laquelle est posée une véritable tasse vide contenant un petit micro dissimulé. Juste devant (ou à côté), un écran affiche en temps réel la surface graphique du café vue de dessus. L'installation fonctionne en boucle autonome, sans intervention extérieure : les fragments apparaissent à la voix puis se dissolvent dans le tourbillon pour accueillir le visiteur suivant.
 
 ### Contribution au logiciel
 
@@ -87,7 +88,7 @@ Henri Michaux / Untitled (Alphabet) (1944) : Pour l'invention de signes graphiqu
 
 - Établissez un planning des étapes clés de votre projet :
   - **Étape 1 :** Définition du concept, mise en scène visuelle, storyboard et vidéo de simulation, exploration technique (reconnaissance vocale, choix du micro).
-  - **Étape 2 :** 
+  - **Étape 2 :** Finalisation de la logique audio et de détection dans Unity, choix visuel entre symboles Unicode et images 2D (PNG), début de création du shader en temps réel pour le fond de café.
   - **Étape 3 :** 
 
 
@@ -101,6 +102,12 @@ Henri Michaux / Untitled (Alphabet) (1944) : Pour l'invention de signes graphiqu
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
 ### JJ/MM/AAAA
+
+###### 30/11/2026
+*   **Ce que j'ai fait :** Mise en place de la structure de base du projet sur Unity 2D (objet manager et prefab pour les fragments) et écriture du script prototype (`CupManager.cs`) pour tester l'audio et les mouvements (détection du volume du micro, apparition d'objets, mouvement physique, puis tourbillon vers le centre et réinitialisation une fois un seuil atteint). Test de la reconnaissance vocale en temps réel (`Speech-to-Text`) et clarification de la direction : comme le but n'est pas d'archiver les paroles, il n'est pas nécessaire de reconnaître le « vrai » contenu des mots, mais plutôt de les convertir en caractères Unicode ou symboles abstraits et d'ajouter un effet de shader.
+*   **Problèmes rencontrés :** La détection audio simple (le volume du son) fonctionne, mais lorsque j'ai essayé d'utiliser la reconnaissance vocale (`Speech-to-Text`) pour transcrire les paroles, la reconnaissance ne fonctionnait pas. De plus, j'hésite encore sur le rendu visuel : utiliser des images de lettres abstraites dessinées moi-même (PNG) ou garder des symboles Unicode comme dans le test d'aujourd'hui.
+*   **Prochaine étape :** Maintenant que j'ai vérifié que le fonctionnement de base est possible, je vais découper le code en petites étapes pour tester chaque fonction séparément. Je compte terminer au maximum la logique audio cette semaine et commencer le shader, afin de pouvoir mettre en place la forme générale de l'installation pour la semaine prochaine.
+*   **Captures / liens :** ![Test Unity](img/test4.png) ![Notes de code](img/301126.jpg)
 
 ###### 27/11/2026
 *   **Ce que j'ai fait :** Réalisation d'une nouvelle vidéo test avec un rendu plus proche d'un vrai café, suivie d'un échange individuel avec le prof pour comparer les essais. Le prof a trouvé que la version graphique était plus intéressante et faisait mieux passer le sens du projet, en mentionnant le style du *skeuomorphisme* (tout en gardant cette évocation du café pour l'affiner ensuite).
