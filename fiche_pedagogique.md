@@ -47,10 +47,17 @@ La visualisation de l'invisible (la voix) sous de nouvelles formes, et l'interac
 - **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :**
 Jusqu'ici, j'ai surtout travaillé sur des sujets assez grands, comme des problèmes de société. Pour ce cours, j'ai voulu réduire l'échelle et m'intéresser aux petits stress et aux légères plaintes qu'on a pendant une pause-café. J'avais envie de relier un objet ordinaire à un écran interactif pour créer un petit moment de détente au quotidien. Ce qui m'a aussi intéressée, c'est de rassembler ces soucis mais de les transformer en images illisibles : on peut ainsi exprimer ce qu'on ressent plus librement, sans gêne.
 
-#### Outils et techniques
+### Outils et techniques
+* **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :**
+  * Unity (C#) & ShaderLab / HLSL
+  * Hydra (prototypage visuel des shaders)
+  * Matériel physique : tasse et microphone
+  * Git / GitHub (suivi et versioning)
 
-- **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :**
-- **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :** La capture sonore en temps réel et la reconnaissance vocale reliée à l'affichage de texte dans Unity ; l'ajout d'effets physiques simples pour faire tomber et bouger les lettres ; et l'expérimentation de shaders en temps réel pour créer et ajuster l'effet de tourbillon du café.
+* **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :**
+  * Capture sonore en temps réel via le micro (détection du volume) reliée à l'apparition de glyphes dans Unity
+  * Simulation physique 2D simple (`Rigidbody2D`) pour la chute et le mouvement des fragments
+  * Création et synchronisation de shaders en temps réel
 
 #### Références artistiques
 
