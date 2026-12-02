@@ -70,8 +70,7 @@ La pertinence du dispositif repose aussi sur le choix de l'illisibilité et de l
   - **Golan Levin / Zachary Lieberman, *Messa di Voce* (2003) :** Pour la manière dont la voix captée par un micro se transforme en temps réel en formes abstraites et en fragments visuels qui tombent et s'accumulent à l'écran.
   - **Hiroshi Ishii / MIT Media Lab, *musicBottles* (1999) :** Pour l'utilisation d'un contenant ordinaire (une bouteille, comme ici une tasse) comme interface physique intuitive à la place d'un clavier ou d'une souris.
   - **Henri Michaux / *Untitled (Alphabet)* (1944) :** Pour l'invention de signes graphiques illisibles qui ressemblent à une écriture secrète, permettant de garder une trace visuelle des paroles tout en cachant leur sens.
-  - **Cookie Collective ([cookie.paris](https://cookie.paris/all/)) :** Pour les expérimentations autour du live coding et des shaders graphiques en temps réel.
-  - **Patricio Gonzalez Vivo & Jen Lowe, *The Book of Shaders* — Chapitre 11 : Noise ([thebookofshaders.com](https://thebookofshaders.com/11/)) :** Pour la génération de mouvements organiques et fluides par le code grâce au bruit (*noise*).
+  - **Patricio Gonzalez Vivo & Jen Lowe, *The Book of Shaders* ([thebookofshaders.com](https://thebookofshaders.com/11/)) :** Pour la génération de mouvements organiques et fluides par le code grâce au bruit (*noise*).
 
 
 
@@ -117,8 +116,10 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 *   **Ce que j'ai fait :** Test d'un effet de tourbillon en trame de points sur Hydra, puis intégration de cet effet dans Unity avec un shader de fond personnalisé (`HydraFlowBackground`) et un shader de dissolution pour le texte (`LegacyTextHydraDissolve`). Mise à jour du script `CupManager.cs` pour transmettre les données du fond via une `RenderTexture` : le micro fait apparaître des symboles Unicode, et une fois la limite atteinte, le fond accélère et les symboles se dissolvent.
 *   **Problèmes rencontrés :** Bug d'affichage temporaire dans Unity 6 où les symboles apparaissaient sous forme de carrés blancs à cause d'un problème de liaison de la texture de police. Surtout, il est encore difficile de faire en sorte que les symboles fondent naturellement en suivant les formes et les vagues du shader de fond (l'animation du fond s'est bloquée après le passage au contrôle par script et l'effet de disparition n'est pas encore assez fluide).
 *   **Prochaine étape :** Corriger la liaison entre le shader de fond et le shader de texte dans Unity pour que les symboles se fondent naturellement dans le motif du café. Ajuster les réglages visuels (couleurs, intensité de déformation, durée), choisir définitivement entre les symboles Unicode ou des dessins 2D (PNG), puis préparer le dispositif physique (tasse, micro, écran) pour la présentation.
-*   **Captures / liens :** <br><img src="img/test5.png" width="350">
-
+*   **Captures / liens :** <br><img src="img/hydra1.png" width="350">
+                           <br><img src="img/hydra2.png" width="350">
+                           <br><img src="img/hydra3.png" width="350">
+                           <br><img src="img/test5.png" width="350">
 ###### 30/11/2026
 *   **Ce que j'ai fait :** Mise en place de la structure de base du projet sur Unity 2D (objet manager et prefab pour les fragments) et écriture du script prototype (`CupManager.cs`) pour tester l'audio et les mouvements (détection du volume du micro, apparition d'objets, mouvement physique, puis tourbillon vers le centre et réinitialisation une fois un seuil atteint). Test de la reconnaissance vocale en temps réel (`Speech-to-Text`) et clarification de la direction : comme le but n'est pas d'archiver les paroles, il n'est pas nécessaire de reconnaître le « vrai » contenu des mots, mais plutôt de les convertir en caractères Unicode ou symboles abstraits et d'ajouter un effet de shader.
 *   **Problèmes rencontrés :** La détection audio simple (le volume du son) fonctionne, mais lorsque j'ai essayé d'utiliser la reconnaissance vocale (`Speech-to-Text`) pour transcrire les paroles, la reconnaissance ne fonctionnait pas. De plus, j'hésite encore sur le rendu visuel : utiliser des images de lettres abstraites dessinées moi-même (PNG) ou garder des symboles Unicode comme dans le test d'aujourd'hui.
