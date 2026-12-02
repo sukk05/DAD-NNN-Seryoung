@@ -49,7 +49,7 @@ Jusqu'ici, j'ai surtout travaillé sur des sujets assez grands, comme des probl�
 
 ### Outils et techniques
 * **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :**
-  * Unity (C#) & ShaderLab / HLSL
+  * Unity
   * Hydra (prototypage visuel des shaders)
   * Matériel physique : tasse et microphone
   * Git / GitHub (suivi et versioning)
