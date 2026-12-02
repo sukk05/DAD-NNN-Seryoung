@@ -50,18 +50,21 @@ Jusqu'ici, j'ai surtout travaillé sur des sujets assez grands, comme des probl�
 #### Outils et techniques
 
 - **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :**
-- **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :** La capture sonore en temps réel et la reconnaissance vocale (TTS) reliée à l'affichage de texte dans Unity ; l'ajout d'effets physiques simples pour faire tomber et bouger les lettres ; et l'expérimentation de shaders en temps réel pour créer et ajuster l'effet de tourbillon du café.
+- **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :** La capture sonore en temps réel et la reconnaissance vocale reliée à l'affichage de texte dans Unity ; l'ajout d'effets physiques simples pour faire tomber et bouger les lettres ; et l'expérimentation de shaders en temps réel pour créer et ajuster l'effet de tourbillon du café.
 
 #### Références artistiques
 
-Golan Levin / Zachary Lieberman, Messa di Voce (2003) : Pour la manière dont la voix captée par un micro se transforme en temps réel en formes abstraites et en fragments visuels qui tombent et s'accumulent à l'écran.
-
-Hiroshi Ishii / MIT Media Lab, musicBottles (1999) : Pour l'utilisation d'un contenant ordinaire (une bouteille, comme ici une tasse) comme interface physique intuitive à la place d'un clavier ou d'une souris.
-
-Henri Michaux / Untitled (Alphabet) (1944) : Pour l'invention de signes graphiques illisibles qui ressemblent à une écriture secrète, permettant de garder une trace visuelle des paroles tout en cachant leur sens.
-
 - **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :**
+Ce projet s'appuie sur un objet et un rituel très familiers — la pause-café — afin de rendre l'interaction immédiatement intuitive, sans mode d'emploi. Contrairement aux interfaces numériques classiques (clavier ou souris), parler doucement dans une tasse permet un geste naturel et intime.
+
+La pertinence du dispositif repose aussi sur le choix de l'illisibilité et de l'effacement : les paroles ne sont ni archivées ni lisibles par les autres, mais transformées en fragments graphiques (dans un rendu visuel évoquant la surface du café) qui finissent par se dissoudre dans un tourbillon. Ce fonctionnement offre un espace sûr pour déposer les petits soucis du quotidien sans crainte d'être jugé. Enfin, le système fonctionne en boucle autonome en temps réel, ce qui permet à chaque visiteur de vivre une expérience personnelle courte et fluide dans l'espace d'exposition.
+
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
+  - **Golan Levin / Zachary Lieberman, *Messa di Voce* (2003) :** Pour la manière dont la voix captée par un micro se transforme en temps réel en formes abstraites et en fragments visuels qui tombent et s'accumulent à l'écran.
+  - **Hiroshi Ishii / MIT Media Lab, *musicBottles* (1999) :** Pour l'utilisation d'un contenant ordinaire (une bouteille, comme ici une tasse) comme interface physique intuitive à la place d'un clavier ou d'une souris.
+  - **Henri Michaux / *Untitled (Alphabet)* (1944) :** Pour l'invention de signes graphiques illisibles qui ressemblent à une écriture secrète, permettant de garder une trace visuelle des paroles tout en cachant leur sens.
+  - **Cookie Collective ([cookie.paris](https://cookie.paris/all/)) :** Pour les expérimentations autour du live coding et des shaders graphiques en temps réel.
+  - **Patricio Gonzalez Vivo & Jen Lowe, *The Book of Shaders* — Chapitre 11 : Noise ([thebookofshaders.com](https://thebookofshaders.com/11/)) :** Pour la génération de mouvements organiques et fluides par le code grâce au bruit (*noise*).
 
 
 
@@ -89,7 +92,7 @@ Une table sur laquelle est posée une véritable tasse vide contenant un petit m
 - Établissez un planning des étapes clés de votre projet :
   - **Étape 1 :** Définition du concept, mise en scène visuelle, storyboard et vidéo de simulation, exploration technique (reconnaissance vocale, choix du micro).
   - **Étape 2 :** Finalisation de la logique audio et de détection dans Unity, choix visuel entre symboles Unicode et images 2D (PNG), début de création du shader en temps réel pour le fond de café.
-  - **Étape 3 :** 
+  - **Étape 3 :** Assemblage du dispositif physique (tasse, micro et écran), réglage de la sensibilité du micro selon le bruit ambiant de la salle, tests d'autonomie en boucle et mise en espace finale.
 
 
 
@@ -103,20 +106,27 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
 ### JJ/MM/AAAA
 
+###### 01/12/2026
+*   **Ce que j'ai fait :** Test d'un effet de tourbillon en trame de points sur Hydra, puis intégration de cet effet dans Unity avec un shader de fond personnalisé (`HydraFlowBackground`) et un shader de dissolution pour le texte (`LegacyTextHydraDissolve`). Mise à jour du script `CupManager.cs` pour transmettre les données du fond via une `RenderTexture` : le micro fait apparaître des symboles Unicode, et une fois la limite atteinte, le fond accélère et les symboles se dissolvent.
+*   **Problèmes rencontrés :** Bug d'affichage temporaire dans Unity 6 où les symboles apparaissaient sous forme de carrés blancs à cause d'un problème de liaison de la texture de police. Surtout, il est encore difficile de faire en sorte que les symboles fondent naturellement en suivant les formes et les vagues du shader de fond (l'animation du fond s'est bloquée après le passage au contrôle par script et l'effet de disparition n'est pas encore assez fluide).
+*   **Prochaine étape :** Corriger la liaison entre le shader de fond et le shader de texte dans Unity pour que les symboles se fondent naturellement dans le motif du café. Ajuster les réglages visuels (couleurs, intensité de déformation, durée), choisir définitivement entre les symboles Unicode ou des dessins 2D (PNG), puis préparer le dispositif physique (tasse, micro, écran) pour la présentation.
+*   **Captures / liens :** <br><img src="img/test5.png" width="350">
+
 ###### 30/11/2026
 *   **Ce que j'ai fait :** Mise en place de la structure de base du projet sur Unity 2D (objet manager et prefab pour les fragments) et écriture du script prototype (`CupManager.cs`) pour tester l'audio et les mouvements (détection du volume du micro, apparition d'objets, mouvement physique, puis tourbillon vers le centre et réinitialisation une fois un seuil atteint). Test de la reconnaissance vocale en temps réel (`Speech-to-Text`) et clarification de la direction : comme le but n'est pas d'archiver les paroles, il n'est pas nécessaire de reconnaître le « vrai » contenu des mots, mais plutôt de les convertir en caractères Unicode ou symboles abstraits et d'ajouter un effet de shader.
 *   **Problèmes rencontrés :** La détection audio simple (le volume du son) fonctionne, mais lorsque j'ai essayé d'utiliser la reconnaissance vocale (`Speech-to-Text`) pour transcrire les paroles, la reconnaissance ne fonctionnait pas. De plus, j'hésite encore sur le rendu visuel : utiliser des images de lettres abstraites dessinées moi-même (PNG) ou garder des symboles Unicode comme dans le test d'aujourd'hui.
 *   **Prochaine étape :** Maintenant que j'ai vérifié que le fonctionnement de base est possible, je vais découper le code en petites étapes pour tester chaque fonction séparément. Je compte terminer au maximum la logique audio cette semaine et commencer le shader, afin de pouvoir mettre en place la forme générale de l'installation pour la semaine prochaine.
-*   **Captures / liens :** ![Test Unity](img/test4.png) ![Notes de code](img/301126.jpg)
+*   **Captures / liens :** <br><img src="img/test4.png" width="350">
+                           <br><img src="img/301126.jpg" width="350">
 
 ###### 27/11/2026
 *   **Ce que j'ai fait :** Réalisation d'une nouvelle vidéo test avec un rendu plus proche d'un vrai café, suivie d'un échange individuel avec le prof pour comparer les essais. Le prof a trouvé que la version graphique était plus intéressante et faisait mieux passer le sens du projet, en mentionnant le style du *skeuomorphisme* (tout en gardant cette évocation du café pour l'affiner ensuite).
 Nous avons aussi défini la direction technique : utiliser **Unity** et envisager un effet de **shader** généré en temps réel plutôt qu'une vidéo préenregistrée en arrière-plan, afin de pouvoir ajuster les couleurs et les formes. Enfin, mise au clair et ajout des références et pistes discutées.
 *   **Problèmes rencontrés :** Une vidéo préenregistrée est peu flexible, mais créer un shader en temps réel demande des notions de mathématiques un peu complexes à coder soi-même. Il faut aussi éviter de vouloir réaliser tout de suite l'effet final trop complexe (avec les lettres qui se mélangent) et avancer par étapes.
 *   **Prochaine étape :** Commencer le développement sur Unity par la base la plus simple : d'abord relier l'entrée vocale à l'affichage d'un texte à l'écran, puis ajouter de la physique aux lettres pour les faire bouger, et développer le projet progressivement.
-*   **Captures / liens :**![vidéo test1](img/test1.png)
-                          ![vidéo test2](img/test2.png)
-                          ![vidéo test3](img/test3.png)
+*   **Captures / liens :**<br><img src="img/test1.png" width="350">
+                          <br><img src="img/test2.png" width="350">
+                          <br><img src="img/test3.png" width="350">
 
 ###### 25/11/2026
 *   **Ce que j'ai fait :** Mise à jour de la `fiche_pedagogique.md` avec la rédaction de l'étape 1 du planning de travail et l'ajout de références artistiques.
@@ -125,16 +135,17 @@ Réflexion pour simplifier la logique de code : au lieu de déformer les lettres
 *   **Problèmes rencontrés :** Après avoir réalisé les deux vidéos tests, j'hésite sur le rendu visuel : est-ce que l'image à l'écran doit avoir un aspect plus graphique ou ressembler davantage à une vraie boisson (café/liquide) ? Il reste aussi à vérifier par le tournage quel dispositif fonctionne le mieux (écran posé sur la table ou projection).
 *   **Prochaine étape :** Tourner la maquette vidéo avec la vraie tasse et les vidéos tests pour comparer les différents rendus visuels.
 
-*   **Captures / liens :**![Croquis du projet](img/251126.jpg)
+*   **Captures / liens :**<br><img src="img/251126.jpg" width="350">
 
 ##### 24/11/2026
 - **Ce que j'ai fait :** Rédaction des parties « Présentation personnelle » et « Thématiques de recherche » dans la `fiche_pedagogique.md`, et recherche de références. Échange individuel avec le prof autour de l'installation et mise au clair du mot-clé du projet (passer de « surpris » à « souci »). Début du storyboard pour la maquette vidéo(fake it)
 - **Problèmes rencontrés :** Pour fixer la composition de l'écran, il reste plusieurs choix à tester (noir et blanc ou couleurs du café, fragments de texte seuls ou avec des formes abstraites, écran ou vidéoprojection), ainsi que l'outil de reconnaissance vocale (speech-to-text). La maquette vidéo  va servir à tester ces options.
 - **Prochaine étape :** Finir le storyboard, rédiger le planning de travail, explorer les outils techniques nécessaires (reconnaissance vocale, choix du micro, etc.) et préparer les visuels d'écran pour tourner la vidéo.
-- **Captures / liens :** ![Croquis du projet](img/241126.jpg)
+- **Captures / liens :** <br><img src="img/241126.jpg" width="350">
 
 ##### 23/11/2026
 - **Ce que j'ai fait :** Création du dépôt GitHub public (`DAD-NNN-Seryoung`) et début de la `fiche_pedagogique.md` (rédaction de la description du projet). Courte présentation de l'idée, puis mise au clair du concept et recherche de références.
 - **Problèmes rencontrés :** Première utilisation de GitHub Desktop et du Markdown (`.md`), donc j'ai mis un peu de temps à comprendre comment ranger les fichiers et faire des commits. Difficile aussi de développer le projet tout en restant dans ce que je peux coder moi-même. Je me demande encore si je dois vraiment définir un type de stress précis.
 - **Prochaine étape :** Remplir les autres parties de la `fiche_pedagogique.md`. Partager à nouveau l'idée précisée avec le prof (reconnaissance vocale + effet de tourbillon dans le café) et lui demander des références.
-- **Captures / liens :** [Dépôt GitHub](https://github.com/sukk05/DAD-NNN-Seryoung) ![Croquis du projet](img/231126.jpg)
+- **Captures / liens :** <br><img src="img/231126.jpg" width="350">
+                         <br>[Dépôt GitHub](https://github.com/sukk05/DAD-NNN-Seryoung)
