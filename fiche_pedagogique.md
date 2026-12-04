@@ -112,6 +112,12 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
 ### JJ/MM/AAAA
 
+###### 02/12/2026
+*   **Ce que j'ai fait :** Présentation de mi-parcours du projet et retour de l'enseignant. Les points positifs soulignés : le lien clair entre le geste de murmurer dans la tasse et la réaction à l'écran, le choix technique de détecter le volume sonore plutôt que de transcrire les paroles, ainsi que la cohérence entre les références artistiques et les choix visuels et techniques.
+*   **Problèmes rencontrés :** J'ai beaucoup expliqué comment le dispositif fonctionne techniquement, mais l'intention du projet (pourquoi murmurer dans une tasse, pourquoi rendre les signes illisibles et minimiser les informations visuelles) n'était pas assez claire. De plus, je n'ai pas précisé comment le son capté par le micro est préparé et traité comme matériau.
+*   **Prochaine étape :** Clarifier l'intention principale du projet (mettre l'accent sur l'écoute sans distraction visuelle ou sur le fait de laisser partir les soucis sans trace) et mieux expliquer le traitement du son. Finaliser les réglages techniques sur Unity (synchronisation des shaders, choix final des symboles) et préparer l'installation physique avec la vraie tasse et le micro.
+*   **Captures / liens :**
+
 ###### 01/12/2026
 *   **Ce que j'ai fait :** Test d'un effet de tourbillon en trame de points sur Hydra, puis intégration de cet effet dans Unity avec un shader de fond personnalisé (`HydraFlowBackground`) et un shader de dissolution pour le texte (`LegacyTextHydraDissolve`). Mise à jour du script `CupManager.cs` pour transmettre les données du fond via une `RenderTexture` : le micro fait apparaître des symboles Unicode, et une fois la limite atteinte, le fond accélère et les symboles se dissolvent.
 *   **Problèmes rencontrés :** Bug d'affichage temporaire dans Unity 6 où les symboles apparaissaient sous forme de carrés blancs à cause d'un problème de liaison de la texture de police. Surtout, il est encore difficile de faire en sorte que les symboles fondent naturellement en suivant les formes et les vagues du shader de fond (l'animation du fond s'est bloquée après le passage au contrôle par script et l'effet de disparition n'est pas encore assez fluide).
