@@ -112,6 +112,13 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
 ### JJ/MM/AAAA
 
+###### 04/12/2026
+*   **Ce que j'ai fait :** Refonte du shader de fond (`coffeeShader`) à partir d'une nouvelle version Hydra en trame de points : la surface ondule doucement au repos, se déforme progressivement lorsque les fragments s'accumulent, puis forme un tourbillon uniquement au centre.<br>Déclenchement automatique après quelques secondes de silence au lieu d'une limite fixe, apparition depuis le bord inférieur de la tasse avec un atterrissage plus naturel, dissolution progressive du centre vers l'extérieur avec un décalage temporel et un fondu de couleur dans le café, ajout d'une pause (*cooldown*) de 3 secondes avant le cycle suivant, et réglage des paramètres de bruit dans l'Inspector.
+*   **Problèmes rencontrés :** Au début, toute la surface tournait comme un disque et le retour à l'état calme donnait un effet de lecture à l'envers (résolu en limitant la torsion au centre et en adoucissant la décélération). J'ai aussi corrigé une erreur de syntaxe dans un `[Header]` du shader (affichage magenta) et des à-coups lors de l'apparition des fragments.
+<br>J'ai clarifié le choix des caractères Unicode face aux retours : situés entre l'alphabet lisible (qui pousserait à déchiffrer les mots) et de simples formes géométriques (qui perdraient le lien avec la parole), ces signes rigides gardent l'apparence d'un langage tout en restant illisibles, avant de se dissoudre et de s'apaiser dans le café.
+
+*   **Prochaine étape :** Assembler le dispositif physique (vraie tasse, micro et écran) pour la semaine prochaine, calibrer la sensibilité du micro selon le bruit ambiant de la salle, et tester l'autonomie en boucle de l'installation.
+*   **Captures / liens :**<br><video src="img/04_12_26.mp4" width="600" controls></video>
 ###### 02/12/2026
 *   **Ce que j'ai fait :** Présentation de mi-parcours du projet et retour de l'enseignant. Les points positifs soulignés : le lien clair entre le geste de murmurer dans la tasse et la réaction à l'écran, le choix technique de détecter le volume sonore plutôt que de transcrire les paroles, ainsi que la cohérence entre les références artistiques et les choix visuels et techniques.
 *   **Problèmes rencontrés :** J'ai beaucoup expliqué comment le dispositif fonctionne techniquement, mais l'intention du projet (pourquoi murmurer dans une tasse, pourquoi rendre les signes illisibles et minimiser les informations visuelles) n'était pas assez claire. De plus, je n'ai pas précisé comment le son capté par le micro est préparé et traité comme matériau.
