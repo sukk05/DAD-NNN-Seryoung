@@ -53,6 +53,7 @@
   * Hydra (prototypage visuel des shaders)
   * Matériel physique : tasse et microphone
   * Git / GitHub (suivi et versioning)
+  * Gimini
 
 * **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :**
   * Capture sonore en temps réel via le micro (détection du volume) reliée à l'apparition de glyphes dans Unity
@@ -67,16 +68,17 @@
 
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
   - **Golan Levin / Zachary Lieberman, *Messa di Voce* (2003) :** Pour la manière dont la voix captée par un micro se transforme en temps réel en formes abstraites et en fragments visuels qui tombent et s'accumulent à l'écran.
-  <br><img src="img/messadivoce.png" width="150">
+  <br><img src="img/messadivoce.png" width="350">
   <br>([Messa di Voce](https://www.flong.com/archive/projects/messa/index.html))
   - **Hiroshi Ishii / MIT Media Lab, *musicBottles* (1999) :** Pour l'utilisation d'un contenant ordinaire (une bouteille, comme ici une tasse) comme interface physique intuitive à la place d'un clavier ou d'une souris.
-    <br><img src="img/musicbottle.png" width="150">
-  - **Henri Michaux / *Untitled (Alphabet)* (1944) :** Pour l'invention de signes graphiques illisibles qui ressemblent à une écriture secrète, permettant de garder une trace visuelle des paroles tout en cachant leur sens.
+    <br><img src="img/musicbottle.png" width="350">
+  - **Henri Michaux / *Untitled (Alphabet)* (1944) :** Pour l'invention de signes graphiques illisibles qui ressemblent à une écriture secrète, permettant de garder une trace visuelle des paroles tout en cachant leur sens.([Henri Michaux / Untitle](https://www.moma.org/collection/works/479570))
   - **Patricio Gonzalez Vivo & Jen Lowe, *The Book of Shaders*  :** Pour la génération de mouvements organiques et fluides par le code grâce au bruit (*noise*).([thebookofshaders.com](https://thebookofshaders.com/11/))
   - **Olivia Jack, *Hydra* :** Outil de synthèse vidéo et de live coding utilisé pour expérimenter et prototyper les mouvements fluides de la surface du café en temps réel. ([hydra.ojack.xyz](https://hydra.ojack.xyz/))
   - **Christa Sommerer & Laurent Mignonneau, *Life Writer* (2006) :** Pour le dispositif d'installation sur table reliant un objet physique familier à un écran où la saisie se transforme en formes visuelles autonomes.
   - **Byung-Chul Han, *La Société de la transparence* (2012) :** Pour la réflexion sur le droit à l'opacité et à l'effacement face aux systèmes numériques qui enregistrent et exposent tout.
   - **Donald Norman, *The Design of Everyday Things* (1988) :** Pour la notion d'affordance des objets du quotidien et l'approche graphique proche du skeuomorphisme qui rend l'interaction intuitive sans mode d'emploi.
+  - **N. Dozome, *« Grawlixes: More than just a euphemistic way to ∃*%@&! in comics »* (Medium, 2023) :** Pour la référence visuelle aux symboles utilisés dans la bande dessinée afin de masquer le sens littéral des paroles tout en conservant la trace émotionnelle d'une plainte ou d'un grommellement.([Grawlixes](https://dozome.medium.com/grawlixes-more-than-just-a-euphemistic-way-to-in-comics-9926017a8ace/))
 
 
 
@@ -118,13 +120,21 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 
 ### JJ/MM/AAAA
 
+###### 07/12/2026
+*   **Ce que j'ai fait :** Finalisation des réglages colorimétriques et des détails visuels du shader de café (`coffeeShader`). Intégration de la convention graphique des *grawlixes* dans la bande dessinée — qui consiste à remplacer des jurons censurés ou un grommellement par des symboles typographiques pour visualiser la parole sans en révéler les mots — comme référence directe pour le traitement du texte. Adaptation de ce principe à l'atmosphère du projet en enrichissant la liste `unicodeGlyphs` (`CupManager.cs`) à 36 caractères : les signes trop agressifs ou informatiques (`@`, `#`, `&`, `%`, `*`, `?`) ainsi que les lettres issues d'alphabets existants (`ø`, `Ø`, `æ`, `ß`) ont été écartés au profit de glyphes plus abstraits et organiques, fragments géométriques et symboles musicaux. Ajout de références théoriques complémentaires pour consolider l'argumentaire. Passage du QCM en cours, suivi d'une révision ciblée des notions mal comprises.
+*   **Problèmes rencontrés :** Reprendre tels quels les symboles classiques des jurons de BD risquait de créer une tonalité trop agressive ou informatique par rapport au calme de la pause-café ; le filtrage des glyphes a permis de conserver le principe narratif de la BD tout en l'harmonisant avec l'esthétique du café. Quelques notions floues repérées lors du QCM ont également été retravaillées après le test.
+*   **Prochaine étape :** Vérifier que les 36 nouveaux caractères Unicode s'affichent correctement sans bug, tester la sensibilité du micro, et faire des essais pour choisir entre un affichage sur écran de Mac ou par vidéoprojecteur, ainsi que la meilleure façon d'installer et de disposer l'ensemble dans l'espace.
+*   **Captures / liens :**<br><img src="img/test5.png" width="450">
+
+
 ###### 04/12/2026
 *   **Ce que j'ai fait :** Refonte du shader de fond (`coffeeShader`) à partir d'une nouvelle version Hydra en trame de points : la surface ondule doucement au repos, se déforme progressivement lorsque les fragments s'accumulent, puis forme un tourbillon uniquement au centre.<br>Déclenchement automatique après quelques secondes de silence au lieu d'une limite fixe, apparition depuis le bord inférieur de la tasse avec un atterrissage plus naturel, dissolution progressive du centre vers l'extérieur avec un décalage temporel et un fondu de couleur dans le café, ajout d'une pause (*cooldown*) de 3 secondes avant le cycle suivant, et réglage des paramètres de bruit dans l'Inspector.
 *   **Problèmes rencontrés :** Au début, toute la surface tournait comme un disque et le retour à l'état calme donnait un effet de lecture à l'envers (résolu en limitant la torsion au centre et en adoucissant la décélération). J'ai aussi corrigé une erreur de syntaxe dans un `[Header]` du shader (affichage magenta) et des à-coups lors de l'apparition des fragments.
 <br>J'ai clarifié le choix des caractères Unicode face aux retours : situés entre l'alphabet lisible (qui pousserait à déchiffrer les mots) et de simples formes géométriques (qui perdraient le lien avec la parole), ces signes rigides gardent l'apparence d'un langage tout en restant illisibles, avant de se dissoudre et de s'apaiser dans le café.
 
 *   **Prochaine étape :** Assembler le dispositif physique (vraie tasse, micro et écran) pour la semaine prochaine, calibrer la sensibilité du micro selon le bruit ambiant de la salle, et tester l'autonomie en boucle de l'installation.
-*   **Captures / liens :**<br>- [04/12/2026 Vidéo de simulation](https://youtu.be/zkT-FB7AL_k)
+*   **Captures / liens :**
+                          <br>- [04/12/2026 Vidéo de simulation](https://youtu.be/zkT-FB7AL_k)
 
 ###### 02/12/2026
 *   **Ce que j'ai fait :** Présentation de mi-parcours du projet et retour de l'enseignant. Les points positifs soulignés : le lien clair entre le geste de murmurer dans la tasse et la réaction à l'écran, le choix technique de détecter le volume sonore plutôt que de transcrire les paroles, ainsi que la cohérence entre les références artistiques et les choix visuels et techniques.
