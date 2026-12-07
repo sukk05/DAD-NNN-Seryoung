@@ -37,15 +37,15 @@
 
 - **Titre du projet :** Tasse à souci
 - **Description du projet (environ 150 mots) :**
-    *Tasse à souci* est une installation interactive composée d'une tasse vide posée sur une table, équipée d'un petit micro caché, et d'un écran placé devant elle. Le projet part des petits stress du quotidien et de la pause-café comme moment pour les relâcher. Lorsque le visiteur murmure des secrets ou de petites plaintes dans la tasse physique, le micro capte sa voix en temps réel. Sur l'écran — qui montre la surface du café vue de dessus — les mots reconnus tombent et s'accumulent sous forme de fragments pointus, déformés et complètement illisibles. Ainsi, personne ne peut lire ce qui a été dit. Une fois la surface remplie, un tourbillon se forme comme si on remuait avec une cuillère : les fragments fondent doucement dans le café jusqu'à retrouver une surface calme.
+    <br>Tasse à souci est une installation interactive composée d'une tasse vide posée sur une table, équipée d'un petit micro caché, et d'un écran placé devant elle. Le projet part des petits stress du quotidien et de la pause-café comme moment pour les relâcher. Lorsque le visiteur murmure ses soucis dans la tasse physique, le micro capte le son de sa voix en temps réel. Sur l'écran — qui montre la surface graphique du café vue de dessus — des symboles Unicode abstraits et illisibles apparaissent depuis le bord de la tasse. Comme les signes dans les bulles de bande dessinée, ils gardent la trace d'une parole sans en révéler le sens. Après quelques secondes de silence, un tourbillon se forme au centre comme si on remuait avec une cuillère : les fragments fondent doucement dans le café jusqu'à retrouver une surface calme.
 
 #### Thématiques de recherche
 
 - **Thématiques que vous souhaitez explorer :**
-La visualisation de l'invisible (la voix) sous de nouvelles formes, et l'interaction entre un objet du quotidien et un écran.
+<br>La visualisation de l'invisible (la voix) sous de nouvelles formes, et l'interaction entre un objet du quotidien et un écran.
 
 - **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :**
-Jusqu'ici, j'ai surtout travaillé sur des sujets assez grands, comme des problèmes de société. Pour ce cours, j'ai voulu réduire l'échelle et m'intéresser aux petits stress et aux légères plaintes qu'on a pendant une pause-café. J'avais envie de relier un objet ordinaire à un écran interactif pour créer un petit moment de détente au quotidien. Ce qui m'a aussi intéressée, c'est de rassembler ces soucis mais de les transformer en images illisibles : on peut ainsi exprimer ce qu'on ressent plus librement, sans gêne.
+<br>Jusqu'ici, j'ai surtout travaillé sur des sujets assez grands, comme des problèmes de société. Pour ce cours, j'ai voulu réduire l'échelle et m'intéresser aux petits stress et aux légères plaintes qu'on a pendant une pause-café. J'avais envie de relier un objet ordinaire à un écran interactif pour créer un petit moment de détente au quotidien. Ce qui m'a aussi intéressée, c'est de rassembler ces soucis mais de les transformer en images illisibles : on peut ainsi exprimer ce qu'on ressent plus librement, sans gêne.
 
 ### Outils et techniques
 * **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :**
@@ -56,21 +56,27 @@ Jusqu'ici, j'ai surtout travaillé sur des sujets assez grands, comme des probl�
 
 * **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :**
   * Capture sonore en temps réel via le micro (détection du volume) reliée à l'apparition de glyphes dans Unity
-  * Simulation physique 2D simple (`Rigidbody2D`) pour la chute et le mouvement des fragments
+  * Animation et trajectoire des fragments à la surface du café (apparition depuis le bord de la tasse et dissolution progressive)
   * Création et synchronisation de shaders en temps réel
 
 #### Références artistiques
 
 - **Argumentaire expliquant la pertinence de votre projet (environ 150 mots) :**
-Ce projet s'appuie sur un objet et un rituel très familiers — la pause-café — afin de rendre l'interaction immédiatement intuitive, sans mode d'emploi. Contrairement aux interfaces numériques classiques (clavier ou souris), parler doucement dans une tasse permet un geste naturel et intime.
-
-La pertinence du dispositif repose aussi sur le choix de l'illisibilité et de l'effacement : les paroles ne sont ni archivées ni lisibles par les autres, mais transformées en fragments graphiques (dans un rendu visuel évoquant la surface du café) qui finissent par se dissoudre dans un tourbillon. Ce fonctionnement offre un espace sûr pour déposer les petits soucis du quotidien sans crainte d'être jugé. Enfin, le système fonctionne en boucle autonome en temps réel, ce qui permet à chaque visiteur de vivre une expérience personnelle courte et fluide dans l'espace d'exposition.
+<br>Ce projet s'appuie sur un objet et un rituel très familiers — la pause-café — afin de rendre l'interaction immédiatement intuitive, sans mode d'emploi. Contrairement aux interfaces numériques classiques (clavier ou souris), parler doucement dans une tasse permet un geste naturel et intime.
+<br>La pertinence du dispositif repose aussi sur le choix de l'illisibilité et de l'effacement : les paroles ne sont ni archivées ni lisibles par les autres, mais transformées en fragments graphiques (dans un rendu visuel évoquant la surface du café) qui finissent par se dissoudre dans un tourbillon. Ce fonctionnement offre un espace sûr pour déposer les petits soucis du quotidien sans crainte d'être jugé. Enfin, le système fonctionne en boucle autonome en temps réel, ce qui permet à chaque visiteur de vivre une expérience personnelle courte et fluide dans l'espace d'exposition.
 
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
-  - **Golan Levin / Zachary Lieberman, *Messa di Voce* (2003) :** Pour la manière dont la voix captée par un micro se transforme en temps réel en formes abstraites et en fragments visuels qui tombent et s'accumulent à l'écran.([Messa di Voce](https://www.flong.com/archive/projects/messa/index.html))
+  - **Golan Levin / Zachary Lieberman, *Messa di Voce* (2003) :** Pour la manière dont la voix captée par un micro se transforme en temps réel en formes abstraites et en fragments visuels qui tombent et s'accumulent à l'écran.
+  <br><img src="img/messadivoce.png" width="150">
+  <br>([Messa di Voce](https://www.flong.com/archive/projects/messa/index.html))
   - **Hiroshi Ishii / MIT Media Lab, *musicBottles* (1999) :** Pour l'utilisation d'un contenant ordinaire (une bouteille, comme ici une tasse) comme interface physique intuitive à la place d'un clavier ou d'une souris.
+    <br><img src="img/musicbottle.png" width="150">
   - **Henri Michaux / *Untitled (Alphabet)* (1944) :** Pour l'invention de signes graphiques illisibles qui ressemblent à une écriture secrète, permettant de garder une trace visuelle des paroles tout en cachant leur sens.
-  - **Patricio Gonzalez Vivo & Jen Lowe, *The Book of Shaders* ([thebookofshaders.com](https://thebookofshaders.com/11/)) :** Pour la génération de mouvements organiques et fluides par le code grâce au bruit (*noise*).
+  - **Patricio Gonzalez Vivo & Jen Lowe, *The Book of Shaders*  :** Pour la génération de mouvements organiques et fluides par le code grâce au bruit (*noise*).([thebookofshaders.com](https://thebookofshaders.com/11/))
+  - **Olivia Jack, *Hydra* :** Outil de synthèse vidéo et de live coding utilisé pour expérimenter et prototyper les mouvements fluides de la surface du café en temps réel. ([hydra.ojack.xyz](https://hydra.ojack.xyz/))
+  - **Christa Sommerer & Laurent Mignonneau, *Life Writer* (2006) :** Pour le dispositif d'installation sur table reliant un objet physique familier à un écran où la saisie se transforme en formes visuelles autonomes.
+  - **Byung-Chul Han, *La Société de la transparence* (2012) :** Pour la réflexion sur le droit à l'opacité et à l'effacement face aux systèmes numériques qui enregistrent et exposent tout.
+  - **Donald Norman, *The Design of Everyday Things* (1988) :** Pour la notion d'affordance des objets du quotidien et l'approche graphique proche du skeuomorphisme qui rend l'interaction intuitive sans mode d'emploi.
 
 
 
@@ -83,7 +89,7 @@ La pertinence du dispositif repose aussi sur le choix de l'illisibilité et de l
 ### Accrochage de rendu
 
 // Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace : 
-Une table sur laquelle est posée une véritable tasse vide contenant un petit micro dissimulé. Juste devant (ou à côté), un écran affiche en temps réel la surface graphique du café vue de dessus. L'installation fonctionne en boucle autonome, sans intervention extérieure : les fragments apparaissent à la voix puis se dissolvent dans le tourbillon pour accueillir le visiteur suivant.
+<br>Une table sur laquelle est posée une véritable tasse vide contenant un petit micro dissimulé. Juste devant (ou à côté), un écran affiche en temps réel la surface graphique du café vue de dessus. L'installation fonctionne en boucle autonome, sans intervention extérieure : les fragments apparaissent à la voix puis se dissolvent dans le tourbillon pour accueillir le visiteur suivant.
 
 ### Contribution au logiciel
 
@@ -118,7 +124,8 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 <br>J'ai clarifié le choix des caractères Unicode face aux retours : situés entre l'alphabet lisible (qui pousserait à déchiffrer les mots) et de simples formes géométriques (qui perdraient le lien avec la parole), ces signes rigides gardent l'apparence d'un langage tout en restant illisibles, avant de se dissoudre et de s'apaiser dans le café.
 
 *   **Prochaine étape :** Assembler le dispositif physique (vraie tasse, micro et écran) pour la semaine prochaine, calibrer la sensibilité du micro selon le bruit ambiant de la salle, et tester l'autonomie en boucle de l'installation.
-*   **Captures / liens :**<br><video src="img/04_12_26.mp4" width="600" controls></video>
+*   **Captures / liens :**<br>- [04/12/2026 Vidéo de simulation](https://youtu.be/zkT-FB7AL_k)
+
 ###### 02/12/2026
 *   **Ce que j'ai fait :** Présentation de mi-parcours du projet et retour de l'enseignant. Les points positifs soulignés : le lien clair entre le geste de murmurer dans la tasse et la réaction à l'écran, le choix technique de détecter le volume sonore plutôt que de transcrire les paroles, ainsi que la cohérence entre les références artistiques et les choix visuels et techniques.
 *   **Problèmes rencontrés :** J'ai beaucoup expliqué comment le dispositif fonctionne techniquement, mais l'intention du projet (pourquoi murmurer dans une tasse, pourquoi rendre les signes illisibles et minimiser les informations visuelles) n'était pas assez claire. De plus, je n'ai pas précisé comment le son capté par le micro est préparé et traité comme matériau.
@@ -129,25 +136,26 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 *   **Ce que j'ai fait :** Test d'un effet de tourbillon en trame de points sur Hydra, puis intégration de cet effet dans Unity avec un shader de fond personnalisé (`HydraFlowBackground`) et un shader de dissolution pour le texte (`LegacyTextHydraDissolve`). Mise à jour du script `CupManager.cs` pour transmettre les données du fond via une `RenderTexture` : le micro fait apparaître des symboles Unicode, et une fois la limite atteinte, le fond accélère et les symboles se dissolvent.
 *   **Problèmes rencontrés :** Bug d'affichage temporaire dans Unity 6 où les symboles apparaissaient sous forme de carrés blancs à cause d'un problème de liaison de la texture de police. Surtout, il est encore difficile de faire en sorte que les symboles fondent naturellement en suivant les formes et les vagues du shader de fond (l'animation du fond s'est bloquée après le passage au contrôle par script et l'effet de disparition n'est pas encore assez fluide).
 *   **Prochaine étape :** Corriger la liaison entre le shader de fond et le shader de texte dans Unity pour que les symboles se fondent naturellement dans le motif du café. Ajuster les réglages visuels (couleurs, intensité de déformation, durée), choisir définitivement entre les symboles Unicode ou des dessins 2D (PNG), puis préparer le dispositif physique (tasse, micro, écran) pour la présentation.
-*   **Captures / liens :** <br><img src="img/hydra1.png" width="350">
-                           <br><img src="img/hydra2.png" width="350">
-                           <br><img src="img/hydra3.png" width="350">
-                           <br><img src="img/test5.png" width="350">
+*   **Captures / liens :** <br><img src="img/hydra1.png" width="450">
+                           <br><img src="img/hydra2.png" width="450">
+                           <br><img src="img/hydra3.png" width="450">
+                           <br>- [01/12/2026 Vidéo de simulation](https://youtu.be/u1IkhhYz_Z4)
+
 ###### 30/11/2026
 *   **Ce que j'ai fait :** Mise en place de la structure de base du projet sur Unity 2D (objet manager et prefab pour les fragments) et écriture du script prototype (`CupManager.cs`) pour tester l'audio et les mouvements (détection du volume du micro, apparition d'objets, mouvement physique, puis tourbillon vers le centre et réinitialisation une fois un seuil atteint). Test de la reconnaissance vocale en temps réel (`Speech-to-Text`) et clarification de la direction : comme le but n'est pas d'archiver les paroles, il n'est pas nécessaire de reconnaître le « vrai » contenu des mots, mais plutôt de les convertir en caractères Unicode ou symboles abstraits et d'ajouter un effet de shader.
 *   **Problèmes rencontrés :** La détection audio simple (le volume du son) fonctionne, mais lorsque j'ai essayé d'utiliser la reconnaissance vocale (`Speech-to-Text`) pour transcrire les paroles, la reconnaissance ne fonctionnait pas. De plus, j'hésite encore sur le rendu visuel : utiliser des images de lettres abstraites dessinées moi-même (PNG) ou garder des symboles Unicode comme dans le test d'aujourd'hui.
 *   **Prochaine étape :** Maintenant que j'ai vérifié que le fonctionnement de base est possible, je vais découper le code en petites étapes pour tester chaque fonction séparément. Je compte terminer au maximum la logique audio cette semaine et commencer le shader, afin de pouvoir mettre en place la forme générale de l'installation pour la semaine prochaine.
-*   **Captures / liens :** <br><img src="img/test4.png" width="350">
-                           <br><img src="img/301126.jpg" width="350">
+*   **Captures / liens :** <br><img src="img/test4.png" width="450">
+                           <br><img src="img/301126.jpg" width="450">
 
 ###### 27/11/2026
 *   **Ce que j'ai fait :** Réalisation d'une nouvelle vidéo test avec un rendu plus proche d'un vrai café, suivie d'un échange individuel avec le prof pour comparer les essais. Le prof a trouvé que la version graphique était plus intéressante et faisait mieux passer le sens du projet, en mentionnant le style du *skeuomorphisme* (tout en gardant cette évocation du café pour l'affiner ensuite).
 Nous avons aussi défini la direction technique : utiliser **Unity** et envisager un effet de **shader** généré en temps réel plutôt qu'une vidéo préenregistrée en arrière-plan, afin de pouvoir ajuster les couleurs et les formes. Enfin, mise au clair et ajout des références et pistes discutées.
 *   **Problèmes rencontrés :** Une vidéo préenregistrée est peu flexible, mais créer un shader en temps réel demande des notions de mathématiques un peu complexes à coder soi-même. Il faut aussi éviter de vouloir réaliser tout de suite l'effet final trop complexe (avec les lettres qui se mélangent) et avancer par étapes.
 *   **Prochaine étape :** Commencer le développement sur Unity par la base la plus simple : d'abord relier l'entrée vocale à l'affichage d'un texte à l'écran, puis ajouter de la physique aux lettres pour les faire bouger, et développer le projet progressivement.
-*   **Captures / liens :**<br><img src="img/test1.png" width="350">
-                          <br><img src="img/test2.png" width="350">
-                          <br><img src="img/test3.png" width="350">
+*   **Captures / liens :**<br><img src="img/test1.png" width="450">
+                          <br><img src="img/test2.png" width="450">
+                          <br><img src="img/test3.png" width="450">
 
 ###### 25/11/2026
 *   **Ce que j'ai fait :** Mise à jour de la `fiche_pedagogique.md` avec la rédaction de l'étape 1 du planning de travail et l'ajout de références artistiques.
@@ -156,17 +164,17 @@ Réflexion pour simplifier la logique de code : au lieu de déformer les lettres
 *   **Problèmes rencontrés :** Après avoir réalisé les deux vidéos tests, j'hésite sur le rendu visuel : est-ce que l'image à l'écran doit avoir un aspect plus graphique ou ressembler davantage à une vraie boisson (café/liquide) ? Il reste aussi à vérifier par le tournage quel dispositif fonctionne le mieux (écran posé sur la table ou projection).
 *   **Prochaine étape :** Tourner la maquette vidéo avec la vraie tasse et les vidéos tests pour comparer les différents rendus visuels.
 
-*   **Captures / liens :**<br><img src="img/251126.jpg" width="350">
+*   **Captures / liens :**<br><img src="img/251126.jpg" width="450">
 
 ##### 24/11/2026
 - **Ce que j'ai fait :** Rédaction des parties « Présentation personnelle » et « Thématiques de recherche » dans la `fiche_pedagogique.md`, et recherche de références. Échange individuel avec le prof autour de l'installation et mise au clair du mot-clé du projet (passer de « surpris » à « souci »). Début du storyboard pour la maquette vidéo(fake it)
 - **Problèmes rencontrés :** Pour fixer la composition de l'écran, il reste plusieurs choix à tester (noir et blanc ou couleurs du café, fragments de texte seuls ou avec des formes abstraites, écran ou vidéoprojection), ainsi que l'outil de reconnaissance vocale (speech-to-text). La maquette vidéo  va servir à tester ces options.
 - **Prochaine étape :** Finir le storyboard, rédiger le planning de travail, explorer les outils techniques nécessaires (reconnaissance vocale, choix du micro, etc.) et préparer les visuels d'écran pour tourner la vidéo.
-- **Captures / liens :** <br><img src="img/241126.jpg" width="350">
+- **Captures / liens :** <br><img src="img/241126.jpg" width="450">
 
 ##### 23/11/2026
 - **Ce que j'ai fait :** Création du dépôt GitHub public (`DAD-NNN-Seryoung`) et début de la `fiche_pedagogique.md` (rédaction de la description du projet). Courte présentation de l'idée, puis mise au clair du concept et recherche de références.
 - **Problèmes rencontrés :** Première utilisation de GitHub Desktop et du Markdown (`.md`), donc j'ai mis un peu de temps à comprendre comment ranger les fichiers et faire des commits. Difficile aussi de développer le projet tout en restant dans ce que je peux coder moi-même. Je me demande encore si je dois vraiment définir un type de stress précis.
 - **Prochaine étape :** Remplir les autres parties de la `fiche_pedagogique.md`. Partager à nouveau l'idée précisée avec le prof (reconnaissance vocale + effet de tourbillon dans le café) et lui demander des références.
-- **Captures / liens :** <br><img src="img/231126.jpg" width="350">
+- **Captures / liens :** <br><img src="img/231126.jpg" width="450">
                          <br>[Dépôt GitHub](https://github.com/sukk05/DAD-NNN-Seryoung)
