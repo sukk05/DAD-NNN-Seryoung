@@ -18,14 +18,19 @@
 ### Compétences
 
 **CODE CRÉATIF**
+<br>J'ai déjà vu les bases de la programmation (variables, conditions, boucles) à travers le web et le jeu vidéo, mais je débute en C# et dans le code lié au son et aux shaders.
 
 **GIT ET VERSIONING**
+<br>C'est la première fois dans ce cours que j'utilise GitHub Desktop et le format Markdown pour documenter régulièrement mes recherches et mon code.
 
 **INTERACTIVITÉ ET RENDU TEMPS RÉEL**
+<br>Jusqu'ici, mes projets restaient surtout à l'intérieur de l'écran (web, 3D, jeux). Je découvre l'interaction en temps réel avec un capteur externe comme le micro ainsi que la création de shaders.
 
 **INSTALLATION ET MISE EN ESPACE**
+<br>J'ai encore peu d'expérience dans la mise en espace reliant un écran à un objet physique du quotidien pour inviter le public à participer intuitivement.
 
 **PRÉSENTATION ET ARGUMENTATION**
+<br>Je peux présenter simplement mes idées, mais comme je ne maîtrise pas encore bien le français, j'ai besoin de m'entraîner à structurer mon propos et à argumenter mes choix avec des références.
 
 
 
@@ -67,18 +72,27 @@
 <br>La pertinence du dispositif repose aussi sur le choix de l'illisibilité et de l'effacement : les paroles ne sont ni archivées ni lisibles par les autres, mais transformées en fragments graphiques (dans un rendu visuel évoquant la surface du café) qui finissent par se dissoudre dans un tourbillon. Ce fonctionnement offre un espace sûr pour déposer les petits soucis du quotidien sans crainte d'être jugé. Enfin, le système fonctionne en boucle autonome en temps réel, ce qui permet à chaque visiteur de vivre une expérience personnelle courte et fluide dans l'espace d'exposition.
 
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
-  - **Golan Levin / Zachary Lieberman, *Messa di Voce* (2003) :** Pour la manière dont la voix captée par un micro se transforme en temps réel en formes abstraites et en fragments visuels qui tombent et s'accumulent à l'écran.
+  - **Golan Levin / Zachary Lieberman, *Messa di Voce* (2003)**
+  <br>Pour la manière dont la voix captée par un micro se transforme en temps réel en formes abstraites et en fragments visuels qui tombent et s'accumulent à l'écran.
   <br><img src="img/messadivoce.png" width="350">
   <br>([Messa di Voce](https://www.flong.com/archive/projects/messa/index.html))
-  - **Hiroshi Ishii / MIT Media Lab, *musicBottles* (1999) :** Pour l'utilisation d'un contenant ordinaire (une bouteille, comme ici une tasse) comme interface physique intuitive à la place d'un clavier ou d'une souris.
+  - **Hiroshi Ishii / MIT Media Lab, *musicBottles* (1999)** 
+  <br>Pour l'utilisation d'un contenant ordinaire (une bouteille, comme ici une tasse) comme interface physique intuitive à la place d'un clavier ou d'une souris.
     <br><img src="img/musicbottle.png" width="350">
-  - **Henri Michaux / *Untitled (Alphabet)* (1944) :** Pour l'invention de signes graphiques illisibles qui ressemblent à une écriture secrète, permettant de garder une trace visuelle des paroles tout en cachant leur sens.([Henri Michaux / Untitle](https://www.moma.org/collection/works/479570))
-  - **Patricio Gonzalez Vivo & Jen Lowe, *The Book of Shaders*  :** Pour la génération de mouvements organiques et fluides par le code grâce au bruit (*noise*).([thebookofshaders.com](https://thebookofshaders.com/11/))
-  - **Olivia Jack, *Hydra* :** Outil de synthèse vidéo et de live coding utilisé pour expérimenter et prototyper les mouvements fluides de la surface du café en temps réel. ([hydra.ojack.xyz](https://hydra.ojack.xyz/))
-  - **Christa Sommerer & Laurent Mignonneau, *Life Writer* (2006) :** Pour le dispositif d'installation sur table reliant un objet physique familier à un écran où la saisie se transforme en formes visuelles autonomes.
-  - **Byung-Chul Han, *La Société de la transparence* (2012) :** Pour la réflexion sur le droit à l'opacité et à l'effacement face aux systèmes numériques qui enregistrent et exposent tout.
-  - **Donald Norman, *The Design of Everyday Things* (1988) :** Pour la notion d'affordance des objets du quotidien et l'approche graphique proche du skeuomorphisme qui rend l'interaction intuitive sans mode d'emploi.
-  - **N. Dozome, *« Grawlixes: More than just a euphemistic way to ∃*%@&! in comics »* (Medium, 2023) :** Pour la référence visuelle aux symboles utilisés dans la bande dessinée afin de masquer le sens littéral des paroles tout en conservant la trace émotionnelle d'une plainte ou d'un grommellement.([Grawlixes](https://dozome.medium.com/grawlixes-more-than-just-a-euphemistic-way-to-in-comics-9926017a8ace/))
+  - **Henri Michaux / *Untitled (Alphabet)* (1944)**
+  <br>Pour l'invention de signes graphiques illisibles qui ressemblent à une écriture secrète, permettant de garder une trace visuelle des paroles tout en cachant leur sens.([Henri Michaux / Untitle](https://www.moma.org/collection/works/479570))
+  - **Patricio Gonzalez Vivo & Jen Lowe, *The Book of Shaders***
+  <br>Pour la génération de mouvements organiques et fluides par le code grâce au bruit (*noise*).([thebookofshaders.com](https://thebookofshaders.com/11/))
+  - **Olivia Jack, *Hydra***
+  <br>Outil de synthèse vidéo et de live coding utilisé pour expérimenter et prototyper les mouvements fluides de la surface du café en temps réel. ([hydra.ojack.xyz](https://hydra.ojack.xyz/))
+  - **Christa Sommerer & Laurent Mignonneau, *Life Writer* (2006)**
+  <br>Pour le dispositif d'installation sur table reliant un objet physique familier à un écran où la saisie se transforme en formes visuelles autonomes.
+  - **Byung-Chul Han, *La Société de la transparence* (2012)**
+  <br>Pour la réflexion sur le droit à l'opacité et à l'effacement face aux systèmes numériques qui enregistrent et exposent tout.
+  - **Donald Norman, *The Design of Everyday Things* (1988)**
+  <br>Pour la notion d'affordance des objets du quotidien et l'approche graphique proche du skeuomorphisme qui rend l'interaction intuitive sans mode d'emploi.
+  - **N. Dozome, *« Grawlixes: More than just a euphemistic way to ∃*%@&! in comics »* (Medium, 2023)**
+  <br>Pour la référence visuelle aux symboles utilisés dans la bande dessinée afin de masquer le sens littéral des paroles tout en conservant la trace émotionnelle d'une plainte ou d'un grommellement.([Grawlixes](https://dozome.medium.com/grawlixes-more-than-just-a-euphemistic-way-to-in-comics-9926017a8ace/))
 
 
 
