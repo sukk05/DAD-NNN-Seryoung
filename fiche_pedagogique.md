@@ -13,7 +13,7 @@
 ### Présentation personnelle
 
 - **Objectif à court terme :** Dans ce cours, je souhaite relier un objet réel à un espace virtuel interactif, autour des petits secrets et plaintes du quotidien.
-- **Objectif à long terme :** P- Pour mon diplôme (DNA), je veux continuer à explorer mon thème principal — « ce qui se cache derrière le quotidien et les systèmes familiers » — à travers des installations interactives simples.
+- **Objectif à long terme :** Pour mon diplôme (DNA), je veux continuer à explorer mon thème principal — « ce qui se cache derrière le quotidien et les systèmes familiers » — à travers des installations interactives simples.
 
 ### Compétences
 
@@ -105,7 +105,6 @@
 ### Accrochage de rendu
 
 // Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace : 
-<br>### Accrochage de rendu
 
 - **Dispositif et mise en espace :** Sur une table sont disposés une véritable tasse vide et, juste devant elle, un moniteur Mac affichant en plein écran la surface graphique du café vue de dessus. À l'intérieur de la tasse se trouve un petit microphone sans fil, dissimulé sous une fine feuille de papier qui laisse passer le son tout en conservant l'apparence ordinaire de l'objet.
 - **Geste et place du public :** Sans mode d'emploi, le visiteur saisit la tasse et reproduit le geste familier de boire un café : en portant la tasse à sa bouche, il peut y murmurer ses petits soucis de façon intime et naturelle, tout en observant directement devant lui sur le moniteur Mac la transformation puis l'effacement de sa parole.
@@ -138,8 +137,6 @@
 ## Journal de bord
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
-
-### JJ/MM/AAAA
 
 ###### 09/12/2026
 *   **Ce que j'ai fait :**  QCM en cours. Achat d'un micro-cravate sans fil pour l'exposition et réflexion sur la manière de le cacher dans la tasse (avec du papier). Correction de bugs dans `CupManager.cs` découverts après l'export (possibilité de régler la sensibilité avec les flèches `↑`/`↓` même dans le silence, et sauvegarde du réglage au redémarrage de l'app), suivie d'un nouvel export.
