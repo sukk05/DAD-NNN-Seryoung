@@ -50,7 +50,7 @@
 <br>La visualisation de l'invisible (la voix) sous de nouvelles formes, et l'interaction entre un objet du quotidien et un écran.
 
 - **Pourquoi cette thématique vous intéresse-t-elle ? (environ 100 mots) :**
-<br>Jusqu'ici, j'ai surtout travaillé sur des sujets assez grands, comme des problèmes de société. Pour ce cours, j'ai voulu réduire l'échelle et m'intéresser aux petits stress et aux légères plaintes qu'on a pendant une pause-café. J'avais envie de relier un objet ordinaire à un écran interactif pour créer un petit moment de détente au quotidien. Ce qui m'a aussi intéressée, c'est de rassembler ces soucis mais de les transformer en images illisibles : on peut ainsi exprimer ce qu'on ressent plus librement, sans gêne.
+<br>Je m'intéresse à ce qui se cache derrière le quotidien et les systèmes familiers. Jusqu'ici, j'abordais surtout des sujets assez larges uniquement à l'intérieur de l'écran, mais j'ai voulu réduire l'échelle pour observer les objets ordinaires et les sensations invisibles qui nous entourent. Je m'intéresse particulièrement à la manière de rendre perceptible quelque chose d'immatériel et d'éphémère comme la voix. De plus, relier un objet familier à un écran plutôt que d'utiliser un clavier ou une souris permet de créer une interaction beaucoup plus intuitive et intime.
 
 ### Outils et techniques
 * **Outils que vous comptez utiliser (logiciels, langages de programmation, etc.) :**
