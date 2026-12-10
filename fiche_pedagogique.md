@@ -13,7 +13,7 @@
 ### Présentation personnelle
 
 - **Objectif à court terme :** Dans ce cours, je souhaite relier un objet réel à un espace virtuel interactif, autour des petits secrets et plaintes du quotidien.
-- **Objectif à long terme :** Pour mon diplôme (DNA), je veux continuer à explorer mon thème principal — « les espaces virtuels, et ce qu'on y cache ou abandonne » — à travers des installations interactives simples.
+- **Objectif à long terme :** P- Pour mon diplôme (DNA), je veux continuer à explorer mon thème principal — « ce qui se cache derrière le quotidien et les systèmes familiers » — à travers des installations interactives simples.
 
 ### Compétences
 
@@ -58,7 +58,7 @@
   * Hydra (prototypage visuel des shaders)
   * Matériel physique : tasse et microphone
   * Git / GitHub (suivi et versioning)
-  * Gimini
+  * Gemini
 
 * **Techniques spécifiques que vous souhaitez maîtriser ou expérimenter :**
   * Capture sonore en temps réel via le micro (détection du volume) reliée à l'apparition de glyphes dans Unity
@@ -80,7 +80,7 @@
   <br>Pour l'utilisation d'un contenant ordinaire (une bouteille, comme ici une tasse) comme interface physique intuitive à la place d'un clavier ou d'une souris.
     <br><img src="img/musicbottle.png" width="350">
   - **Henri Michaux / *Untitled (Alphabet)* (1944)**
-  <br>Pour l'invention de signes graphiques illisibles qui ressemblent à une écriture secrète, permettant de garder une trace visuelle des paroles tout en cachant leur sens.([Henri Michaux / Untitle](https://www.moma.org/collection/works/479570))
+  <br>Pour l'invention de signes graphiques illisibles qui ressemblent à une écriture secrète, permettant de garder une trace visuelle des paroles tout en cachant leur sens.([Henri Michaux / Untitled](https://www.moma.org/collection/works/479570))
   - **Patricio Gonzalez Vivo & Jen Lowe, *The Book of Shaders***
   <br>Pour la génération de mouvements organiques et fluides par le code grâce au bruit (*noise*).([thebookofshaders.com](https://thebookofshaders.com/11/))
   - **Olivia Jack, *Hydra***
@@ -91,7 +91,7 @@
   <br>Pour la réflexion sur le droit à l'opacité et à l'effacement face aux systèmes numériques qui enregistrent et exposent tout.
   - **Donald Norman, *The Design of Everyday Things* (1988)**
   <br>Pour la notion d'affordance des objets du quotidien et l'approche graphique proche du skeuomorphisme qui rend l'interaction intuitive sans mode d'emploi.
-  - **N. Dozome, *« Grawlixes: More than just a euphemistic way to ∃*%@&! in comics »* (Medium, 2023)**
+  - **N. Dozome, « Grawlixes: More than just a euphemistic way to ∃*%@&! in comics » (Medium, 2023)**
   <br>Pour la référence visuelle aux symboles utilisés dans la bande dessinée afin de masquer le sens littéral des paroles tout en conservant la trace émotionnelle d'une plainte ou d'un grommellement.([Grawlixes](https://dozome.medium.com/grawlixes-more-than-just-a-euphemistic-way-to-in-comics-9926017a8ace/))
 
 
@@ -105,7 +105,14 @@
 ### Accrochage de rendu
 
 // Décrivez ce que vous allez présenter et comment vous comptez le mettre en espace : 
-<br>Une table sur laquelle est posée une véritable tasse vide contenant un petit micro dissimulé. Juste devant (ou à côté), un écran affiche en temps réel la surface graphique du café vue de dessus. L'installation fonctionne en boucle autonome, sans intervention extérieure : les fragments apparaissent à la voix puis se dissolvent dans le tourbillon pour accueillir le visiteur suivant.
+<br>### Accrochage de rendu
+
+- **Dispositif et mise en espace :** Sur une table sont disposés une véritable tasse vide et, juste devant elle, un moniteur Mac affichant en plein écran la surface graphique du café vue de dessus. À l'intérieur de la tasse se trouve un petit microphone sans fil, dissimulé sous une fine feuille de papier qui laisse passer le son tout en conservant l'apparence ordinaire de l'objet.
+- **Geste et place du public :** Sans mode d'emploi, le visiteur saisit la tasse et reproduit le geste familier de boire un café : en portant la tasse à sa bouche, il peut y murmurer ses petits soucis de façon intime et naturelle, tout en observant directement devant lui sur le moniteur Mac la transformation puis l'effacement de sa parole.
+- **Dimension sonore :** Il n'y a aucune bande-son ni enregistrement vocal : seule l'amplitude de la voix est captée en temps réel. Lorsque les signes se dissolvent, un léger son de cuillère remuant le café est diffusé par les haut-parleurs du Mac.
+- **Fonctionnement autonome :** Calibré selon le bruit ambiant de la salle, le système tourne en boucle continue. Après deux secondes de silence, un tourbillon dissout les glyphes, suivi d'une pause de trois secondes avant de retrouver une surface calme pour le visiteur suivant.
+
+  <br><img src="img/installation.jpg" width="450">
 
 ### Contribution au logiciel
 
@@ -135,7 +142,7 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 ### JJ/MM/AAAA
 
 ###### 09/12/2026
-*   **Ce que j'ai fait :** Passage du QCM en cours. Achat d'un micro-cravate sans fil pour l'exposition et réflexion sur la manière de le cacher dans la tasse (avec du papier). Correction de bugs dans `CupManager.cs` découverts après l'export (possibilité de régler la sensibilité avec les flèches `↑`/`↓` même dans le silence, et sauvegarde du réglage au redémarrage de l'app), suivie d'un nouvel export.
+*   **Ce que j'ai fait :**  QCM en cours. Achat d'un micro-cravate sans fil pour l'exposition et réflexion sur la manière de le cacher dans la tasse (avec du papier). Correction de bugs dans `CupManager.cs` découverts après l'export (possibilité de régler la sensibilité avec les flèches `↑`/`↓` même dans le silence, et sauvegarde du réglage au redémarrage de l'app), suivie d'un nouvel export.
 *   **Problèmes rencontrés :** Sur le fichier exporté, les touches de réglage de sensibilité (`↑`/`↓`) ne répondaient pas quand il n'y avait pas de bruit, et la valeur se réinitialisait à chaque ouverture de l'application : j'ai corrigé ces deux points dans le script avant de réexporter.
 *   **Prochaine étape :** Comme c'est le dernier jour, réaliser l'installation finale sur place (tasse, micro sans fil et écran), régler la sensibilité selon le bruit de la salle et relire le texte de présentation.
 *   **Captures / liens :**
@@ -147,7 +154,7 @@ Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
 *   **Captures / liens :**
 
 ###### 07/12/2026
-*   **Ce que j'ai fait :** Finalisation des réglages colorimétriques et des détails visuels du shader de café (`coffeeShader`). Intégration de la convention graphique des *grawlixes* dans la bande dessinée — qui consiste à remplacer des jurons censurés ou un grommellement par des symboles typographiques pour visualiser la parole sans en révéler les mots — comme référence directe pour le traitement du texte. Adaptation de ce principe à l'atmosphère du projet en enrichissant la liste `unicodeGlyphs` (`CupManager.cs`) à 36 caractères : les signes trop agressifs ou informatiques (`@`, `#`, `&`, `%`, `*`, `?`) ainsi que les lettres issues d'alphabets existants (`ø`, `Ø`, `æ`, `ß`) ont été écartés au profit de glyphes plus abstraits et organiques, fragments géométriques et symboles musicaux. Ajout de références théoriques complémentaires pour consolider l'argumentaire. Passage du QCM en cours, suivi d'une révision ciblée des notions mal comprises.
+*   **Ce que j'ai fait :** Finalisation des réglages colorimétriques et des détails visuels du shader de café (`coffeeShader`). Intégration de la convention graphique des *grawlixes* dans la bande dessinée — qui consiste à remplacer des jurons censurés ou un grommellement par des symboles typographiques pour visualiser la parole sans en révéler les mots — comme référence directe pour le traitement du texte. Adaptation de ce principe à l'atmosphère du projet en enrichissant la liste `unicodeGlyphs` (`CupManager.cs`) à 36 caractères : les signes trop agressifs ou informatiques ainsi que les lettres issues d'alphabets existants ont été écartés au profit de glyphes plus abstraits et organiques, fragments géométriques et symboles musicaux. Ajout de références théoriques complémentaires pour consolider l'argumentaire. Passage du QCM en cours, suivi d'une révision ciblée des notions mal comprises.
 *   **Problèmes rencontrés :** Reprendre tels quels les symboles classiques des jurons de BD risquait de créer une tonalité trop agressive ou informatique par rapport au calme de la pause-café ; le filtrage des glyphes a permis de conserver le principe narratif de la BD tout en l'harmonisant avec l'esthétique du café. Quelques notions floues repérées lors du QCM ont également été retravaillées après le test.
 *   **Prochaine étape :** Vérifier que les 36 nouveaux caractères Unicode s'affichent correctement sans bug, tester la sensibilité du micro, et faire des essais pour choisir entre un affichage sur écran de Mac ou par vidéoprojecteur, ainsi que la meilleure façon d'installer et de disposer l'ensemble dans l'espace.
 *   **Captures / liens :**<br><img src="img/test5.png" width="450">
