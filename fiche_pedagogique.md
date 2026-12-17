@@ -74,11 +74,11 @@
 - **Références artistiques qui inspirent votre travail (livres, artistes, œuvres, etc.) :**
   - **Golan Levin / Zachary Lieberman, *Messa di Voce* (2003)**
   <br>Pour la manière dont la voix captée par un micro se transforme en temps réel en formes abstraites et en fragments visuels qui tombent et s'accumulent à l'écran.
-  <br><img src="img/messadivoce.png" width="350">
+  <br><img src="img/messadivoce.png" width="250">
   <br>([Messa di Voce](https://www.flong.com/archive/projects/messa/index.html))
   - **Hiroshi Ishii / MIT Media Lab, *musicBottles* (1999)** 
   <br>Pour l'utilisation d'un contenant ordinaire (une bouteille, comme ici une tasse) comme interface physique intuitive à la place d'un clavier ou d'une souris.
-    <br><img src="img/musicbottle.png" width="350">
+    <br><img src="img/musicbottle.png" width="250">
   - **Henri Michaux / *Untitled (Alphabet)* (1944)**
   <br>Pour l'invention de signes graphiques illisibles qui ressemblent à une écriture secrète, permettant de garder une trace visuelle des paroles tout en cachant leur sens.([Henri Michaux / Untitled](https://www.moma.org/collection/works/479570))
   - **Patricio Gonzalez Vivo & Jen Lowe, *The Book of Shaders***
@@ -93,14 +93,9 @@
   <br>Pour la notion d'affordance des objets du quotidien et l'approche graphique proche du skeuomorphisme qui rend l'interaction intuitive sans mode d'emploi.
   - **N. Dozome, « Grawlixes: More than just a euphemistic way to ∃*%@&! in comics » (Medium, 2023)**
   <br>Pour la référence visuelle aux symboles utilisés dans la bande dessinée afin de masquer le sens littéral des paroles tout en conservant la trace émotionnelle d'une plainte ou d'un grommellement.([Grawlixes](https://dozome.medium.com/grawlixes-more-than-just-a-euphemistic-way-to-in-comics-9926017a8ace/))
+  <br><img src="img/grawlixes.png" width="250">
 
 
-
-## Actions
-
-### Présentation orale d'un sujet artistique ou design (documentation de recherche)
-
-// Sujet choisi, membres du groupe, date de passage et lien vers votre présentation :
 
 ### Accrochage de rendu
 
@@ -113,9 +108,6 @@
 
   <br><img src="img/installation.jpg" width="450">
 
-### Contribution au logiciel
-
-// Décrivez votre participation à la conception de l'outil commun et votre réflexion sur le sens du logiciel :
 
 
 
@@ -129,14 +121,19 @@
   - **Étape 3 :** Assemblage du dispositif physique (tasse, micro et écran), réglage de la sensibilité du micro selon le bruit ambiant de la salle, tests d'autonomie en boucle et mise en espace finale.
 
 
-
-## Commentaires et questions
-
-// Avez-vous des questions ou des préoccupations à propos du cours ou de vos projets ? :
-
 ## Journal de bord
 
 Ajoutez une entrée à chaque jour de cours, la plus récente en haut.
+
+###### 11/12/2026
+-   **Ce que j'ai fait :** Installation et présentation finale (*accrochage de rendu*). Ajout de `final.md`, de la vidéo et du code source (`code/`).
+-   **Problèmes rencontrés :** Incompatibilité macOS et finitions de l'installation à améliorer (détails dans `final.md`).
+-   **Prochaine étape :** Fin du cours.
+-   **Captures / liens :**
+    <br>- [Page finale et bilan (`final.md`)](final.md)
+    <br>- [Vidéo finale](https://youtu.be/Veh-zVfmIBQ)
+    <br>- [Code source (`code/`)](code/)
+
 
 ###### 09/12/2026
 *   **Ce que j'ai fait :**  QCM en cours. Achat d'un micro-cravate sans fil pour l'exposition et réflexion sur la manière de le cacher dans la tasse (avec du papier). Correction de bugs dans `CupManager.cs` découverts après l'export (possibilité de régler la sensibilité avec les flèches `↑`/`↓` même dans le silence, et sauvegarde du réglage au redémarrage de l'app), suivie d'un nouvel export.
